@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T19:13:09.494362+00:00",
+  "generated_at": "2026-12-05T18:49:23.620728+00:00",
   "range": {
-    "start": "2026-12-04",
-    "end": "2027-03-04"
+    "start": "2026-12-05",
+    "end": "2027-03-05"
   },
   "sources": [
     {
@@ -14,7 +14,7 @@
     {
       "rink": "Viglirolo Rink",
       "ok": true,
-      "event_count": 23,
+      "event_count": 22,
       "stale": false
     },
     {
@@ -26,78 +26,18 @@
     {
       "rink": "Cronin Rink",
       "ok": false,
-      "event_count": 18,
+      "event_count": 17,
       "stale": true,
       "error": "TypeError: 'NoneType' object is not iterable"
     },
     {
       "rink": "Warrior Ice Arena",
       "ok": true,
-      "event_count": 75,
+      "event_count": 72,
       "stale": false
     }
   ],
   "events": [
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "stick_puck",
-      "title": "Public Hockey",
-      "start": "2026-12-04T08:00:00-05:00",
-      "end": "2026-12-04T08:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Hockey Sept-Dec 2026 Weekday Public Hockey",
-      "id": "17306f7ceb49c5d8"
-    },
-    {
-      "rink": "Cronin Rink",
-      "city": "Revere",
-      "address": "870 Revere Beach Pkwy, Revere, MA",
-      "kind": "public_skate",
-      "title": "FMC Ice Sports - Public Skating",
-      "start": "2026-12-04T12:30:00-05:00",
-      "end": "2026-12-04T14:30:00-05:00",
-      "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
-      "notes": "",
-      "id": "acc4d67e316d83a1"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "public_skate",
-      "title": "Public Skating",
-      "start": "2026-12-04T14:00:00-05:00",
-      "end": "2026-12-04T14:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Skating Sept-Dec 2026 - Weekday Public Skating",
-      "id": "33a7ef977721911e"
-    },
-    {
-      "rink": "Viglirolo Rink",
-      "city": "Belmont",
-      "address": "10 Concord Ave, Belmont, MA",
-      "kind": "public_skate",
-      "title": "Public Skate",
-      "start": "2026-12-04T20:00:00-05:00",
-      "end": "2026-12-04T21:00:00-05:00",
-      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
-      "notes": "$7.00 Res, $10.00 Non-Res",
-      "id": "618da94917deb571"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "public_skate",
-      "title": "Public Skating",
-      "start": "2026-12-04T21:00:00-05:00",
-      "end": "2026-12-04T21:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Friday Rock n Skate Sept-Dec 2026 -",
-      "id": "b8af7bbb551c1fb3"
-    },
     {
       "rink": "Warrior Ice Arena",
       "city": "Boston",
@@ -620,11 +560,11 @@
       "address": "90 Guest St, Boston, MA",
       "kind": "public_skate",
       "title": "Public Skating",
-      "start": "2026-12-12T18:00:00-05:00",
-      "end": "2026-12-12T18:50:00-05:00",
+      "start": "2026-12-12T17:00:00-05:00",
+      "end": "2026-12-12T17:50:00-05:00",
       "source_url": "https://warrior.finnlyconnect.com/schedule/20",
       "notes": "Activity: Public Skating Sept-Dec 2026 - Weekend Public Skating",
-      "id": "45f2bc53f4a6afa7"
+      "id": "ceb6b351cab62282"
     },
     {
       "rink": "LoConte Rink",
