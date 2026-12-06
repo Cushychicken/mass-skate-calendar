@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T18:49:23.620728+00:00",
+  "generated_at": "2026-12-06T18:46:13.856298+00:00",
   "range": {
-    "start": "2026-12-05",
-    "end": "2027-03-05"
+    "start": "2026-12-06",
+    "end": "2027-03-06"
   },
   "sources": [
     {
@@ -38,30 +38,6 @@
     }
   ],
   "events": [
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "public_skate",
-      "title": "Public Skating",
-      "start": "2026-12-05T11:00:00-05:00",
-      "end": "2026-12-05T12:20:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Skating Sept-Dec 2026 - Weekend Public Skating",
-      "id": "2e1c47e79b32b7ab"
-    },
-    {
-      "rink": "LoConte Rink",
-      "city": "Medford",
-      "address": "97 Locust St, Medford, MA",
-      "kind": "public_skate",
-      "title": "Public Skating - Public Skating",
-      "start": "2026-12-05T19:00:00-05:00",
-      "end": "2026-12-05T21:00:00-05:00",
-      "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
-      "notes": "",
-      "id": "07b8a618a594d22e"
-    },
     {
       "rink": "Warrior Ice Arena",
       "city": "Boston",
@@ -2425,6 +2401,30 @@
       "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
       "notes": "",
       "id": "e87e084b22c60dc5"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "public_skate",
+      "title": "Public Skating",
+      "start": "2027-03-06T12:30:00-05:00",
+      "end": "2027-03-06T13:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "",
+      "id": "52d0c91f460c266e"
+    },
+    {
+      "rink": "LoConte Rink",
+      "city": "Medford",
+      "address": "97 Locust St, Medford, MA",
+      "kind": "public_skate",
+      "title": "Public Skating - Public Skating",
+      "start": "2027-03-06T19:00:00-05:00",
+      "end": "2027-03-06T21:00:00-05:00",
+      "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
+      "notes": "",
+      "id": "b0ce5d7f6339e7c2"
     }
   ]
 }
