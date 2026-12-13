@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12T03:28:04.179442+00:00",
+  "generated_at": "2026-12-13T02:04:23.925604+00:00",
   "range": {
-    "start": "2026-12-12",
-    "end": "2027-03-12"
+    "start": "2026-12-13",
+    "end": "2027-03-13"
   },
   "sources": [
     {
@@ -14,7 +14,7 @@
     {
       "rink": "Viglirolo Rink",
       "ok": true,
-      "event_count": 17,
+      "event_count": 15,
       "stale": false
     },
     {
@@ -33,59 +33,11 @@
     {
       "rink": "Warrior Ice Arena",
       "ok": true,
-      "event_count": 59,
+      "event_count": 58,
       "stale": false
     }
   ],
   "events": [
-    {
-      "rink": "Viglirolo Rink",
-      "city": "Belmont",
-      "address": "10 Concord Ave, Belmont, MA",
-      "kind": "stick_puck",
-      "title": "Stick and Puck",
-      "start": "2026-12-11T07:40:00-05:00",
-      "end": "2026-12-11T09:00:00-05:00",
-      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=29877",
-      "notes": "$7.00 Res, $10.00 Non-Res",
-      "id": "8e2fc491e956f471"
-    },
-    {
-      "rink": "Viglirolo Rink",
-      "city": "Belmont",
-      "address": "10 Concord Ave, Belmont, MA",
-      "kind": "public_skate",
-      "title": "Public Skate",
-      "start": "2026-12-11T20:00:00-05:00",
-      "end": "2026-12-11T21:00:00-05:00",
-      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
-      "notes": "$7.00 Res, $10.00 Non-Res",
-      "id": "25d00e4c40b017a9"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "public_skate",
-      "title": "Public Skating",
-      "start": "2026-12-12T17:00:00-05:00",
-      "end": "2026-12-12T17:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Skating Sept-Dec 2026 - Weekend Public Skating",
-      "id": "ceb6b351cab62282"
-    },
-    {
-      "rink": "LoConte Rink",
-      "city": "Medford",
-      "address": "97 Locust St, Medford, MA",
-      "kind": "public_skate",
-      "title": "Public Skating - Public Skating",
-      "start": "2026-12-12T19:00:00-05:00",
-      "end": "2026-12-12T21:00:00-05:00",
-      "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
-      "notes": "",
-      "id": "bdd5f6919dfe1ff3"
-    },
     {
       "rink": "Warrior Ice Arena",
       "city": "Boston",
@@ -2029,6 +1981,18 @@
       "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
       "notes": "",
       "id": "964a627527c27f8f"
+    },
+    {
+      "rink": "LoConte Rink",
+      "city": "Medford",
+      "address": "97 Locust St, Medford, MA",
+      "kind": "public_skate",
+      "title": "Public Skating - Public Skating",
+      "start": "2027-03-13T19:00:00-05:00",
+      "end": "2027-03-13T21:00:00-05:00",
+      "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
+      "notes": "",
+      "id": "76c144499c3d2acb"
     }
   ]
 }
