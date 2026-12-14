@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-13T02:04:23.925604+00:00",
+  "generated_at": "2026-12-14T01:59:51.458678+00:00",
   "range": {
-    "start": "2026-12-13",
-    "end": "2027-03-13"
+    "start": "2026-12-14",
+    "end": "2027-03-14"
   },
   "sources": [
     {
@@ -26,54 +26,18 @@
     {
       "rink": "Cronin Rink",
       "ok": false,
-      "event_count": 11,
+      "event_count": 10,
       "stale": true,
       "error": "TypeError: 'NoneType' object is not iterable"
     },
     {
       "rink": "Warrior Ice Arena",
       "ok": true,
-      "event_count": 58,
+      "event_count": 56,
       "stale": false
     }
   ],
   "events": [
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "stick_puck",
-      "title": "Public Hockey",
-      "start": "2026-12-13T07:00:00-05:00",
-      "end": "2026-12-13T07:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Hockey Sept-Dec 2026 Weekend Public Hockey",
-      "id": "911c8cd6acfb5a2c"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "public_skate",
-      "title": "Public Skating",
-      "start": "2026-12-13T12:30:00-05:00",
-      "end": "2026-12-13T13:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Skating Sept-Dec 2026 - Weekend Public Skating",
-      "id": "333d5b82ff287b26"
-    },
-    {
-      "rink": "LoConte Rink",
-      "city": "Medford",
-      "address": "97 Locust St, Medford, MA",
-      "kind": "public_skate",
-      "title": "Public Skating - Public Skating",
-      "start": "2026-12-13T14:00:00-05:00",
-      "end": "2026-12-13T16:00:00-05:00",
-      "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
-      "notes": "",
-      "id": "d59c9d356ef72bdc"
-    },
     {
       "rink": "Viglirolo Rink",
       "city": "Belmont",
@@ -85,18 +49,6 @@
       "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
       "notes": "$7.00 Res, $10.00 Non-Res",
       "id": "fc3ced7bb19423f0"
-    },
-    {
-      "rink": "Cronin Rink",
-      "city": "Revere",
-      "address": "870 Revere Beach Pkwy, Revere, MA",
-      "kind": "public_skate",
-      "title": "FMC Ice Sports - Public Skating",
-      "start": "2026-12-13T14:30:00-05:00",
-      "end": "2026-12-13T16:30:00-05:00",
-      "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
-      "notes": "",
-      "id": "126d4531dc1b62c0"
     },
     {
       "rink": "Viglirolo Rink",
@@ -1993,6 +1945,18 @@
       "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
       "notes": "",
       "id": "76c144499c3d2acb"
+    },
+    {
+      "rink": "LoConte Rink",
+      "city": "Medford",
+      "address": "97 Locust St, Medford, MA",
+      "kind": "public_skate",
+      "title": "Public Skating - Public Skating",
+      "start": "2027-03-14T14:00:00-04:00",
+      "end": "2027-03-14T16:00:00-04:00",
+      "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
+      "notes": "",
+      "id": "45865a2bdbd983c9"
     }
   ]
 }
