@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-15T07:45:08.586992+00:00",
+  "generated_at": "2026-12-16T04:46:55.271174+00:00",
   "range": {
-    "start": "2026-12-15",
-    "end": "2027-03-15"
+    "start": "2026-12-16",
+    "end": "2027-03-16"
   },
   "sources": [
     {
@@ -20,96 +20,24 @@
     {
       "rink": "Stoneham Arena",
       "ok": true,
-      "event_count": 11,
+      "event_count": 10,
       "stale": false
     },
     {
       "rink": "Cronin Rink",
       "ok": false,
-      "event_count": 9,
+      "event_count": 8,
       "stale": true,
       "error": "TypeError: 'NoneType' object is not iterable"
     },
     {
       "rink": "Warrior Ice Arena",
       "ok": true,
-      "event_count": 55,
+      "event_count": 61,
       "stale": false
     }
   ],
   "events": [
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "public_skate",
-      "title": "Public Skating",
-      "start": "2026-12-15T08:10:00-05:00",
-      "end": "2026-12-15T09:00:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Skating Sept-Dec 2026 - Weekday Public Skating",
-      "id": "f61b830d7760f314"
-    },
-    {
-      "rink": "LoConte Rink",
-      "city": "Medford",
-      "address": "97 Locust St, Medford, MA",
-      "kind": "public_skate",
-      "title": "Public Skating - Public Skating",
-      "start": "2026-12-15T10:00:00-05:00",
-      "end": "2026-12-15T13:00:00-05:00",
-      "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
-      "notes": "",
-      "id": "432de6279d2eb66a"
-    },
-    {
-      "rink": "Stoneham Arena",
-      "city": "Stoneham",
-      "address": "101 Montvale Ave, Stoneham, MA",
-      "kind": "public_skate",
-      "title": "PUBLIC SKATING",
-      "start": "2026-12-15T10:00:00-05:00",
-      "end": "2026-12-15T11:45:00-05:00",
-      "source_url": "https://www.stoneham-ma.gov/calendar.aspx?CID=26",
-      "notes": "*ARENA DOES NOT SUPPLY MILK CRATES, YOU ARE WELCOME TO SUPPLY YOUR OWN* \n*HELMETS ARE MANDATORY FOR CHILDREN UNDER 10* \n**CHILDREN UNDER 14 MUST HAVE ADULT SUPERVISION PRESENT**  \n*** ARENA DOES NOT HAVE SKATE RENTALS OR SKATE SHARPENING*** \n*** ARENA IS SKATE AT OWN RISK, NOT RESPONSIBLE FOR NEGLIGENT SKATERS OR PATRONS*** \n https://www.stoneham-ma.gov/calendar.aspx?EID=9201",
-      "id": "14c7e8554da19176"
-    },
-    {
-      "rink": "Cronin Rink",
-      "city": "Revere",
-      "address": "870 Revere Beach Pkwy, Revere, MA",
-      "kind": "public_skate",
-      "title": "FMC Ice Sports - Public Skating",
-      "start": "2026-12-15T12:30:00-05:00",
-      "end": "2026-12-15T14:30:00-05:00",
-      "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
-      "notes": "",
-      "id": "f8ef6c04774cab48"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "stick_puck",
-      "title": "Public Hockey",
-      "start": "2026-12-15T13:00:00-05:00",
-      "end": "2026-12-15T13:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Hockey Sept-Dec 2026 Weekday Public Hockey",
-      "id": "d63148e37851b06a"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "public_skate",
-      "title": "Public Skating",
-      "start": "2026-12-15T15:00:00-05:00",
-      "end": "2026-12-15T15:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Skating Sept-Dec 2026 - Weekday Public Skating",
-      "id": "fac4d0b498a053c6"
-    },
     {
       "rink": "Viglirolo Rink",
       "city": "Belmont",
@@ -740,11 +668,35 @@
       "address": "90 Guest St, Boston, MA",
       "kind": "stick_puck",
       "title": "Public Hockey",
-      "start": "2026-12-26T08:00:00-05:00",
-      "end": "2026-12-26T08:50:00-05:00",
+      "start": "2026-12-26T08:30:00-05:00",
+      "end": "2026-12-26T09:20:00-05:00",
       "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Hockey Sept-Dec 2026 Weekend Public Hockey - Holiday",
-      "id": "9ea1263136eb24dc"
+      "notes": "Activity: Public Hockey (Over 16 yrs old) Weekend Public Hockey",
+      "id": "d0775df594e6d8e4"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
+      "start": "2026-12-26T09:30:00-05:00",
+      "end": "2026-12-26T10:20:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Hockey (Under 16 yrs old) Weekend Public Hockey",
+      "id": "ca8cf503e2e46043"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "public_skate",
+      "title": "Public Skating",
+      "start": "2026-12-26T10:30:00-05:00",
+      "end": "2026-12-26T11:20:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Skating Sept-Dec 2026 - Weekend Public Skating",
+      "id": "8bf27248da465c84"
     },
     {
       "rink": "Warrior Ice Arena",
@@ -894,6 +846,18 @@
       "rink": "Warrior Ice Arena",
       "city": "Boston",
       "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
+      "start": "2026-12-29T11:30:00-05:00",
+      "end": "2026-12-29T12:20:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Hockey Sept-Dec 2026  Weekday Public Hockey (holiday)",
+      "id": "b932147bd9a68fe6"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
       "kind": "public_skate",
       "title": "Public Skating",
       "start": "2026-12-29T13:00:00-05:00",
@@ -951,6 +915,18 @@
       "id": "ccd7ad5ab860f7ab"
     },
     {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
+      "start": "2026-12-30T10:00:00-05:00",
+      "end": "2026-12-30T10:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Hockey (Under 16 yrs old) Weekday Public Hockey (holiday)",
+      "id": "cd3fdb828cd9d40e"
+    },
+    {
       "rink": "Viglirolo Rink",
       "city": "Belmont",
       "address": "10 Concord Ave, Belmont, MA",
@@ -961,6 +937,18 @@
       "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
       "notes": "$7.00 Res, $10.00 Non-Res",
       "id": "6a4b7ed532af1279"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
+      "start": "2026-12-30T11:00:00-05:00",
+      "end": "2026-12-30T11:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Hockey (Over 16 yrs old)  Weekday Public Hockey (Holiday)",
+      "id": "f03bfd2c4fce1682"
     },
     {
       "rink": "Warrior Ice Arena",
@@ -1028,6 +1016,30 @@
       "address": "90 Guest St, Boston, MA",
       "kind": "public_skate",
       "title": "Public Skating",
+      "start": "2026-12-31T16:00:00-05:00",
+      "end": "2026-12-31T16:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Skating Sept-Dec 2026 - Weekday Public Skating (holiday)",
+      "id": "0e80b64847cb3ffd"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
+      "start": "2026-12-31T17:00:00-05:00",
+      "end": "2026-12-31T17:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Hockey Sept-Dec 2026 Weekday Public Hockey (holiday)",
+      "id": "6f2f9349c67f3d45"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "public_skate",
+      "title": "Public Skating",
       "start": "2027-01-01T13:00:00-05:00",
       "end": "2027-01-01T13:50:00-05:00",
       "source_url": "https://warrior.finnlyconnect.com/schedule/20",
@@ -1038,13 +1050,37 @@
       "rink": "Warrior Ice Arena",
       "city": "Boston",
       "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
+      "start": "2027-01-01T14:00:00-05:00",
+      "end": "2027-01-01T14:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Hockey 2027 - Weekday Public Hockey (holiday)",
+      "id": "0d355403ac289415"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
       "kind": "public_skate",
       "title": "Public Skating",
+      "start": "2027-01-01T15:00:00-05:00",
+      "end": "2027-01-01T15:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Skating 2027 - Weekday Public Skating - Holiday",
+      "id": "6653c6580fdb7fb4"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
       "start": "2027-01-01T16:00:00-05:00",
       "end": "2027-01-01T16:50:00-05:00",
       "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Skating 2027 - Weekday Public Skating - Holiday",
-      "id": "e24b78911581ec0e"
+      "notes": "Activity: Public Hockey 2027 - Weekday Public Hockey (holiday)",
+      "id": "2f3553eb140c6a5b"
     },
     {
       "rink": "Warrior Ice Arena",
@@ -1873,6 +1909,18 @@
       "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
       "notes": "",
       "id": "45865a2bdbd983c9"
+    },
+    {
+      "rink": "LoConte Rink",
+      "city": "Medford",
+      "address": "97 Locust St, Medford, MA",
+      "kind": "public_skate",
+      "title": "Public Skating - Public Skating",
+      "start": "2027-03-16T10:00:00-04:00",
+      "end": "2027-03-16T13:00:00-04:00",
+      "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
+      "notes": "",
+      "id": "29aa622184a731a1"
     }
   ]
 }
