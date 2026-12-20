@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T15:30:00.657841+00:00",
+  "generated_at": "2026-12-20T15:43:06.108045+00:00",
   "range": {
-    "start": "2026-12-19",
-    "end": "2027-03-19"
+    "start": "2026-12-20",
+    "end": "2027-03-20"
   },
   "sources": [
     {
@@ -38,30 +38,6 @@
     }
   ],
   "events": [
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "public_skate",
-      "title": "Public Skating",
-      "start": "2026-12-19T12:30:00-05:00",
-      "end": "2026-12-19T13:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Skating Sept-Dec 2026 - Weekend Public Skating",
-      "id": "cea3a0205ede3d6e"
-    },
-    {
-      "rink": "LoConte Rink",
-      "city": "Medford",
-      "address": "97 Locust St, Medford, MA",
-      "kind": "public_skate",
-      "title": "Public Skating - Public Skating",
-      "start": "2026-12-19T19:00:00-05:00",
-      "end": "2026-12-19T21:00:00-05:00",
-      "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
-      "notes": "",
-      "id": "4f8d1e90bb319b6b"
-    },
     {
       "rink": "Warrior Ice Arena",
       "city": "Boston",
@@ -1681,6 +1657,30 @@
       "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
       "notes": "",
       "id": "23be33791e2d38d3"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "public_skate",
+      "title": "Public Skating",
+      "start": "2027-03-20T12:30:00-04:00",
+      "end": "2027-03-20T13:50:00-04:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "HOLD FOR PUBLIC SKATING",
+      "id": "f2783c11d1fffcad"
+    },
+    {
+      "rink": "LoConte Rink",
+      "city": "Medford",
+      "address": "97 Locust St, Medford, MA",
+      "kind": "public_skate",
+      "title": "Public Skating - Public Skating",
+      "start": "2027-03-20T19:00:00-04:00",
+      "end": "2027-03-20T21:00:00-04:00",
+      "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
+      "notes": "",
+      "id": "0ca439d581a8641f"
     }
   ]
 }
