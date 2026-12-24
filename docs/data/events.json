@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-23T17:25:54.414323+00:00",
+  "generated_at": "2026-12-24T10:25:05.266727+00:00",
   "range": {
-    "start": "2026-12-23",
-    "end": "2027-03-23"
+    "start": "2026-12-24",
+    "end": "2027-03-24"
   },
   "sources": [
     {
       "rink": "LoConte Rink",
       "ok": true,
-      "event_count": 64,
+      "event_count": 63,
       "stale": false
     },
     {
       "rink": "Viglirolo Rink",
       "ok": true,
-      "event_count": 7,
+      "event_count": 5,
       "stale": false
     },
     {
@@ -26,90 +26,18 @@
     {
       "rink": "Cronin Rink",
       "ok": false,
-      "event_count": 2,
+      "event_count": 1,
       "stale": true,
       "error": "TypeError: 'NoneType' object is not iterable"
     },
     {
       "rink": "Warrior Ice Arena",
       "ok": true,
-      "event_count": 45,
+      "event_count": 43,
       "stale": false
     }
   ],
   "events": [
-    {
-      "rink": "Viglirolo Rink",
-      "city": "Belmont",
-      "address": "10 Concord Ave, Belmont, MA",
-      "kind": "stick_puck",
-      "title": "Stick and Puck",
-      "start": "2026-12-23T09:00:00-05:00",
-      "end": "2026-12-23T10:50:00-05:00",
-      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=29877",
-      "notes": "$7.00 Res, $10.00 Non-Res",
-      "id": "1f45c02e9aaba68e"
-    },
-    {
-      "rink": "LoConte Rink",
-      "city": "Medford",
-      "address": "97 Locust St, Medford, MA",
-      "kind": "public_skate",
-      "title": "Public Skating - Public Skating",
-      "start": "2026-12-23T10:00:00-05:00",
-      "end": "2026-12-23T13:00:00-05:00",
-      "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
-      "notes": "",
-      "id": "2af9b92045abc1a2"
-    },
-    {
-      "rink": "Viglirolo Rink",
-      "city": "Belmont",
-      "address": "10 Concord Ave, Belmont, MA",
-      "kind": "public_skate",
-      "title": "Public Skate",
-      "start": "2026-12-23T11:00:00-05:00",
-      "end": "2026-12-23T13:20:00-05:00",
-      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
-      "notes": "$7.00 Res, $10.00 Non-Res",
-      "id": "04440a875783e042"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "stick_puck",
-      "title": "Public Hockey",
-      "start": "2026-12-23T12:00:00-05:00",
-      "end": "2026-12-23T12:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Hockey Sept-Dec 2026 Weekday Public Hockey",
-      "id": "c96f9756a7ae9227"
-    },
-    {
-      "rink": "Cronin Rink",
-      "city": "Revere",
-      "address": "870 Revere Beach Pkwy, Revere, MA",
-      "kind": "public_skate",
-      "title": "FMC Ice Sports - Public Skating",
-      "start": "2026-12-23T12:30:00-05:00",
-      "end": "2026-12-23T14:30:00-05:00",
-      "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
-      "notes": "",
-      "id": "12bf5b0d5daf765d"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "public_skate",
-      "title": "Public Skating",
-      "start": "2026-12-23T13:00:00-05:00",
-      "end": "2026-12-23T13:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Skating Sept-Dec 2026 - Weekday Public Skating",
-      "id": "48e673f4aab17e32"
-    },
     {
       "rink": "LoConte Rink",
       "city": "Medford",
@@ -284,11 +212,11 @@
       "address": "10 Concord Ave, Belmont, MA",
       "kind": "public_skate",
       "title": "Public Skate",
-      "start": "2026-12-28T11:00:00-05:00",
-      "end": "2026-12-28T13:20:00-05:00",
+      "start": "2026-12-28T10:30:00-05:00",
+      "end": "2026-12-28T12:50:00-05:00",
       "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
       "notes": "$7.00 Res, $10.00 Non-Res",
-      "id": "8db3ec57f0067809"
+      "id": "f4d2044cadf951ec"
     },
     {
       "rink": "Warrior Ice Arena",
