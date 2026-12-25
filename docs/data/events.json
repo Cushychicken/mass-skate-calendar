@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T10:25:05.266727+00:00",
+  "generated_at": "2026-12-25T10:23:03.078558+00:00",
   "range": {
-    "start": "2026-12-24",
-    "end": "2027-03-24"
+    "start": "2026-12-25",
+    "end": "2027-03-25"
   },
   "sources": [
     {
       "rink": "LoConte Rink",
       "ok": true,
-      "event_count": 63,
+      "event_count": 62,
       "stale": false
     },
     {
@@ -26,8 +26,8 @@
     {
       "rink": "Cronin Rink",
       "ok": false,
-      "event_count": 1,
-      "stale": true,
+      "event_count": 0,
+      "stale": false,
       "error": "TypeError: 'NoneType' object is not iterable"
     },
     {
@@ -38,30 +38,6 @@
     }
   ],
   "events": [
-    {
-      "rink": "LoConte Rink",
-      "city": "Medford",
-      "address": "97 Locust St, Medford, MA",
-      "kind": "public_skate",
-      "title": "Public Skating - Public Skating",
-      "start": "2026-12-24T10:00:00-05:00",
-      "end": "2026-12-24T13:00:00-05:00",
-      "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
-      "notes": "",
-      "id": "76ca6bd37f69cf18"
-    },
-    {
-      "rink": "Cronin Rink",
-      "city": "Revere",
-      "address": "870 Revere Beach Pkwy, Revere, MA",
-      "kind": "public_skate",
-      "title": "FMC Ice Sports - Public Skating",
-      "start": "2026-12-24T12:30:00-05:00",
-      "end": "2026-12-24T14:30:00-05:00",
-      "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
-      "notes": "",
-      "id": "0d72001e4085c3f9"
-    },
     {
       "rink": "Warrior Ice Arena",
       "city": "Boston",
