@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T10:23:06.427366+00:00",
+  "generated_at": "2026-12-29T10:23:09.300501+00:00",
   "range": {
-    "start": "2026-12-28",
-    "end": "2027-03-28"
+    "start": "2026-12-29",
+    "end": "2027-03-29"
   },
   "sources": [
     {
       "rink": "LoConte Rink",
       "ok": true,
-      "event_count": 60,
+      "event_count": 59,
       "stale": false
     },
     {
@@ -20,7 +20,7 @@
     {
       "rink": "Stoneham Arena",
       "ok": true,
-      "event_count": 3,
+      "event_count": 1,
       "stale": false
     },
     {
@@ -32,83 +32,11 @@
     {
       "rink": "Warrior Ice Arena",
       "ok": true,
-      "event_count": 70,
+      "event_count": 87,
       "stale": false
     }
   ],
   "events": [
-    {
-      "rink": "LoConte Rink",
-      "city": "Medford",
-      "address": "97 Locust St, Medford, MA",
-      "kind": "public_skate",
-      "title": "Public Skating - Public Skating",
-      "start": "2026-12-28T10:00:00-05:00",
-      "end": "2026-12-28T13:00:00-05:00",
-      "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
-      "notes": "",
-      "id": "d17e46eb8fa35e51"
-    },
-    {
-      "rink": "Stoneham Arena",
-      "city": "Stoneham",
-      "address": "101 Montvale Ave, Stoneham, MA",
-      "kind": "public_skate",
-      "title": "PUBLIC SKATING 10:30-11:50am",
-      "start": "2026-12-28T10:30:00-05:00",
-      "end": "2026-12-28T11:50:00-05:00",
-      "source_url": "https://www.stoneham-ma.gov/calendar.aspx?CID=26",
-      "notes": " https://www.stoneham-ma.gov/calendar.aspx?EID=9274",
-      "id": "ac86092839654cf3"
-    },
-    {
-      "rink": "Viglirolo Rink",
-      "city": "Belmont",
-      "address": "10 Concord Ave, Belmont, MA",
-      "kind": "public_skate",
-      "title": "Public Skate",
-      "start": "2026-12-28T10:30:00-05:00",
-      "end": "2026-12-28T12:50:00-05:00",
-      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
-      "notes": "$7.00 Res, $10.00 Non-Res",
-      "id": "f4d2044cadf951ec"
-    },
-    {
-      "rink": "Cronin Rink",
-      "city": "Revere",
-      "address": "870 Revere Beach Pkwy, Revere, MA",
-      "kind": "public_skate",
-      "title": "FMC Ice Sports - Public Skating",
-      "start": "2026-12-28T12:30:00-05:00",
-      "end": "2026-12-28T14:30:00-05:00",
-      "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
-      "notes": "",
-      "id": "fa4f88c5db4946c7"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "public_skate",
-      "title": "Public Skating",
-      "start": "2026-12-28T13:00:00-05:00",
-      "end": "2026-12-28T13:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Skating Sept-Dec 2026 - Weekday Public Skating - Holiday",
-      "id": "eb3f6e2489cb3815"
-    },
-    {
-      "rink": "Stoneham Arena",
-      "city": "Stoneham",
-      "address": "101 Montvale Ave, Stoneham, MA",
-      "kind": "stick_puck",
-      "title": "ADULT STICK PRACTICE ***IS FULL if you do not have a confirmed spot you will not skate***",
-      "start": "2026-12-28T14:00:00-05:00",
-      "end": "2026-12-28T15:45:00-05:00",
-      "source_url": "https://www.stoneham-ma.gov/calendar.aspx?CID=26",
-      "notes": "You must Pre-Register via email to: arenainfo@stoneham-ma.gov https://www.stoneham-ma.gov/calendar.aspx?EID=9267",
-      "id": "cca054d002b4449c"
-    },
     {
       "rink": "LoConte Rink",
       "city": "Medford",
@@ -180,6 +108,18 @@
       "source_url": "https://warrior.finnlyconnect.com/schedule/20",
       "notes": "Activity: Public Skating Sept-Dec 2026 - Weekday Public Skating - Holiday",
       "id": "61f2cfcc5805f735"
+    },
+    {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "public_skate",
+      "title": "Public Skate",
+      "start": "2026-12-29T13:30:00-05:00",
+      "end": "2026-12-29T14:50:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "60fa894498e332fa"
     },
     {
       "rink": "Warrior Ice Arena",
@@ -260,7 +200,7 @@
       "kind": "public_skate",
       "title": "Public Skate",
       "start": "2026-12-30T11:00:00-05:00",
-      "end": "2026-12-30T13:20:00-05:00",
+      "end": "2026-12-30T13:50:00-05:00",
       "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
       "notes": "$7.00 Res, $10.00 Non-Res",
       "id": "6a4b7ed532af1279"
@@ -444,6 +384,18 @@
       "source_url": "https://warrior.finnlyconnect.com/schedule/20",
       "notes": "Activity: Public Hockey 2027 - Weekday Public Hockey (holiday)",
       "id": "2f3553eb140c6a5b"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
+      "start": "2027-01-02T08:30:00-05:00",
+      "end": "2027-01-02T09:20:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Hockey 2027 - Weekend Public Hockey",
+      "id": "8b7b918b89ea266e"
     },
     {
       "rink": "Warrior Ice Arena",
@@ -674,6 +626,18 @@
       "id": "cf463077cb939334"
     },
     {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "public_skate",
+      "title": "Public Skating",
+      "start": "2027-01-07T08:10:00-05:00",
+      "end": "2027-01-07T09:00:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Skating 2027 - Weekday Public Skating",
+      "id": "a1982508cb25e296"
+    },
+    {
       "rink": "LoConte Rink",
       "city": "Medford",
       "address": "97 Locust St, Medford, MA",
@@ -698,6 +662,18 @@
       "id": "b19269c9eaa1d098"
     },
     {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
+      "start": "2027-01-08T08:00:00-05:00",
+      "end": "2027-01-08T08:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Hockey 2027 - Weekday Public Hockey",
+      "id": "d7c19aa2b7fdf357"
+    },
+    {
       "rink": "Cronin Rink",
       "city": "Revere",
       "address": "870 Revere Beach Pkwy, Revere, MA",
@@ -715,10 +691,22 @@
       "address": "90 Guest St, Boston, MA",
       "kind": "public_skate",
       "title": "Public Skating",
+      "start": "2027-01-08T14:00:00-05:00",
+      "end": "2027-01-08T14:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Skating 2027 - Weekday Public Skating",
+      "id": "49685d125d4bc329"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "public_skate",
+      "title": "Public Skating",
       "start": "2027-01-09T12:30:00-05:00",
       "end": "2027-01-09T13:50:00-05:00",
       "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "",
+      "notes": "Activity: Public Skating 2027 - Weekend Public Skating",
       "id": "ea4b5b46a64d2c60"
     },
     {
@@ -926,6 +914,18 @@
       "id": "c36185f19f3e7258"
     },
     {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "public_skate",
+      "title": "Public Skating",
+      "start": "2027-01-14T08:10:00-05:00",
+      "end": "2027-01-14T09:00:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Skating 2027 - Weekday Public Skating",
+      "id": "a0a78cd4407aee63"
+    },
+    {
       "rink": "LoConte Rink",
       "city": "Medford",
       "address": "97 Locust St, Medford, MA",
@@ -938,6 +938,18 @@
       "id": "a9f742154fc884fb"
     },
     {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
+      "start": "2027-01-14T12:00:00-05:00",
+      "end": "2027-01-14T12:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Hockey 2027 - Weekday Public Hockey",
+      "id": "ad0b39cc9878ecd9"
+    },
+    {
       "rink": "Cronin Rink",
       "city": "Revere",
       "address": "870 Revere Beach Pkwy, Revere, MA",
@@ -948,6 +960,30 @@
       "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
       "notes": "",
       "id": "87eaaa2ebeb1dfe4"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "public_skate",
+      "title": "Public Skating",
+      "start": "2027-01-14T13:00:00-05:00",
+      "end": "2027-01-14T13:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Skating 2027 -  Weekday Public Skating",
+      "id": "914f888c6413df59"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
+      "start": "2027-01-15T08:00:00-05:00",
+      "end": "2027-01-15T08:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Hockey 2027 - Weekday Public Hockey",
+      "id": "ac24018cd614bf3f"
     },
     {
       "rink": "Cronin Rink",
@@ -967,10 +1003,22 @@
       "address": "90 Guest St, Boston, MA",
       "kind": "public_skate",
       "title": "Public Skating",
+      "start": "2027-01-15T14:00:00-05:00",
+      "end": "2027-01-15T14:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Skating 2027 - Weekday Public Skating",
+      "id": "6f90eba186e31c85"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "public_skate",
+      "title": "Public Skating",
       "start": "2027-01-16T16:30:00-05:00",
       "end": "2027-01-16T17:50:00-05:00",
       "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "",
+      "notes": "Activity: Public Skating 2027 - Weekend Public Skating",
       "id": "22f554f9286f8033"
     },
     {
@@ -1190,6 +1238,18 @@
       "id": "7b03810015e59ec5"
     },
     {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "public_skate",
+      "title": "Public Skating",
+      "start": "2027-01-21T08:10:00-05:00",
+      "end": "2027-01-21T09:00:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Skating 2027 - Weekday Public Skating",
+      "id": "003b4639fc136d00"
+    },
+    {
       "rink": "LoConte Rink",
       "city": "Medford",
       "address": "97 Locust St, Medford, MA",
@@ -1202,6 +1262,30 @@
       "id": "2d6ef2ca81c4f1cb"
     },
     {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
+      "start": "2027-01-21T11:00:00-05:00",
+      "end": "2027-01-21T11:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Hockey 2027 - Weekday Public Hockey",
+      "id": "4d4eab15610f3096"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "public_skate",
+      "title": "Public Skating",
+      "start": "2027-01-21T12:00:00-05:00",
+      "end": "2027-01-21T12:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Skating 2027 - Weekday Public Skating",
+      "id": "698301fc096247a0"
+    },
+    {
       "rink": "Cronin Rink",
       "city": "Revere",
       "address": "870 Revere Beach Pkwy, Revere, MA",
@@ -1212,6 +1296,30 @@
       "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
       "notes": "",
       "id": "6656a54ee2f9b93f"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
+      "start": "2027-01-22T08:00:00-05:00",
+      "end": "2027-01-22T08:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Hockey 2027 - Weekday Public Hockey",
+      "id": "299eb6d1282c1bec"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
+      "start": "2027-01-22T12:00:00-05:00",
+      "end": "2027-01-22T12:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Hockey 2027 - Weekday Public Hockey",
+      "id": "b0ffba8057796e5b"
     },
     {
       "rink": "Cronin Rink",
@@ -1231,10 +1339,22 @@
       "address": "90 Guest St, Boston, MA",
       "kind": "public_skate",
       "title": "Public Skating",
+      "start": "2027-01-22T14:00:00-05:00",
+      "end": "2027-01-22T14:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Skating 2027 - Weekday Public Skating",
+      "id": "2e551f67c0e46553"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "public_skate",
+      "title": "Public Skating",
       "start": "2027-01-23T16:30:00-05:00",
       "end": "2027-01-23T17:40:00-05:00",
       "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "",
+      "notes": "Activity: Public Skating 2027 - Weekend Public Skating",
       "id": "2d29ffb113c6d54e"
     },
     {
@@ -1442,6 +1562,18 @@
       "id": "d4e1bfd72555ef85"
     },
     {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "public_skate",
+      "title": "Public Skating",
+      "start": "2027-01-28T08:10:00-05:00",
+      "end": "2027-01-28T09:00:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Skating 2027 - Weekday Public Skating",
+      "id": "41d3c9538f1a7f35"
+    },
+    {
       "rink": "LoConte Rink",
       "city": "Medford",
       "address": "97 Locust St, Medford, MA",
@@ -1466,6 +1598,18 @@
       "id": "443f954a8a3f165b"
     },
     {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "stick_puck",
+      "title": "Public Hockey",
+      "start": "2027-01-29T08:00:00-05:00",
+      "end": "2027-01-29T08:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Hockey 2027 - Weekday Public Hockey",
+      "id": "16f454c78b90b230"
+    },
+    {
       "rink": "Cronin Rink",
       "city": "Revere",
       "address": "870 Revere Beach Pkwy, Revere, MA",
@@ -1476,6 +1620,18 @@
       "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
       "notes": "",
       "id": "5ae6f84ced8b103d"
+    },
+    {
+      "rink": "Warrior Ice Arena",
+      "city": "Boston",
+      "address": "90 Guest St, Boston, MA",
+      "kind": "public_skate",
+      "title": "Public Skating",
+      "start": "2027-01-29T14:00:00-05:00",
+      "end": "2027-01-29T14:50:00-05:00",
+      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
+      "notes": "Activity: Public Skating 2027 - Weekday Public Skating",
+      "id": "7651b6d0fa76f705"
     },
     {
       "rink": "LoConte Rink",
@@ -2616,6 +2772,18 @@
       "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
       "notes": "",
       "id": "e7a7406ccc5cd8a7"
+    },
+    {
+      "rink": "Cronin Rink",
+      "city": "Revere",
+      "address": "870 Revere Beach Pkwy, Revere, MA",
+      "kind": "public_skate",
+      "title": "FMC Ice Sports - Public Skating",
+      "start": "2027-03-29T12:30:00-04:00",
+      "end": "2027-03-29T14:30:00-04:00",
+      "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
+      "notes": "",
+      "id": "bca41d0eac5872c0"
     }
   ]
 }
