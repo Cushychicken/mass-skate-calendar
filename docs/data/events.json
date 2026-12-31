@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-30T10:23:40.398937+00:00",
+  "generated_at": "2026-12-31T10:23:39.990748+00:00",
   "range": {
-    "start": "2026-12-30",
-    "end": "2027-03-30"
+    "start": "2026-12-31",
+    "end": "2027-03-31"
   },
   "sources": [
     {
       "rink": "LoConte Rink",
       "ok": true,
-      "event_count": 58,
+      "event_count": 57,
       "stale": false
     },
     {
       "rink": "Viglirolo Rink",
       "ok": true,
-      "event_count": 2,
+      "event_count": 21,
       "stale": false
     },
     {
       "rink": "Stoneham Arena",
       "ok": true,
-      "event_count": 1,
+      "event_count": 0,
       "stale": false
     },
     {
@@ -32,131 +32,11 @@
     {
       "rink": "Warrior Ice Arena",
       "ok": true,
-      "event_count": 82,
+      "event_count": 77,
       "stale": false
     }
   ],
   "events": [
-    {
-      "rink": "Viglirolo Rink",
-      "city": "Belmont",
-      "address": "10 Concord Ave, Belmont, MA",
-      "kind": "stick_puck",
-      "title": "Stick and Puck",
-      "start": "2026-12-30T09:00:00-05:00",
-      "end": "2026-12-30T10:50:00-05:00",
-      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=29877",
-      "notes": "$7.00 Res, $10.00 Non-Res",
-      "id": "74162fba4d8ae832"
-    },
-    {
-      "rink": "LoConte Rink",
-      "city": "Medford",
-      "address": "97 Locust St, Medford, MA",
-      "kind": "public_skate",
-      "title": "Public Skating - Public Skating",
-      "start": "2026-12-30T10:00:00-05:00",
-      "end": "2026-12-30T13:00:00-05:00",
-      "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
-      "notes": "",
-      "id": "ccd7ad5ab860f7ab"
-    },
-    {
-      "rink": "Stoneham Arena",
-      "city": "Stoneham",
-      "address": "101 Montvale Ave, Stoneham, MA",
-      "kind": "stick_puck",
-      "title": "ADULT STICK PRACTICE *YOU MUST PRE-REGISTER SPACE LIMITED*",
-      "start": "2026-12-30T10:00:00-05:00",
-      "end": "2026-12-30T11:45:00-05:00",
-      "source_url": "https://www.stoneham-ma.gov/calendar.aspx?CID=26",
-      "notes": "You must Pre-Register via email to: arenainfo@stoneham-ma.gov\t https://www.stoneham-ma.gov/calendar.aspx?EID=9276",
-      "id": "53d52f63f577cab8"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "stick_puck",
-      "title": "Public Hockey",
-      "start": "2026-12-30T10:00:00-05:00",
-      "end": "2026-12-30T10:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Hockey (Under 16 yrs old) Weekday Public Hockey (holiday)",
-      "id": "cd3fdb828cd9d40e"
-    },
-    {
-      "rink": "Viglirolo Rink",
-      "city": "Belmont",
-      "address": "10 Concord Ave, Belmont, MA",
-      "kind": "public_skate",
-      "title": "Public Skate",
-      "start": "2026-12-30T11:00:00-05:00",
-      "end": "2026-12-30T13:50:00-05:00",
-      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
-      "notes": "$7.00 Res, $10.00 Non-Res",
-      "id": "6a4b7ed532af1279"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "stick_puck",
-      "title": "Public Hockey",
-      "start": "2026-12-30T11:00:00-05:00",
-      "end": "2026-12-30T11:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Hockey (Over 16 yrs old)  Weekday Public Hockey (Holiday)",
-      "id": "f03bfd2c4fce1682"
-    },
-    {
-      "rink": "Cronin Rink",
-      "city": "Revere",
-      "address": "870 Revere Beach Pkwy, Revere, MA",
-      "kind": "public_skate",
-      "title": "FMC Ice Sports - Public Skating",
-      "start": "2026-12-30T12:30:00-05:00",
-      "end": "2026-12-30T14:30:00-05:00",
-      "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
-      "notes": "",
-      "id": "bdb93d044580ce88"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "public_skate",
-      "title": "Public Skating",
-      "start": "2026-12-30T13:00:00-05:00",
-      "end": "2026-12-30T13:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Skating Sept-Dec 2026 - Weekday Public Skating - Holiday",
-      "id": "479acd20c66e0bb6"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "stick_puck",
-      "title": "Public Hockey",
-      "start": "2026-12-30T14:00:00-05:00",
-      "end": "2026-12-30T14:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Hockey Sept-Dec 2026 Weekday Public Hockey - Holiday",
-      "id": "873b9534d59ab1d5"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "stick_puck",
-      "title": "Public Hockey",
-      "start": "2026-12-30T16:00:00-05:00",
-      "end": "2026-12-30T16:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Hockey Sept-Dec 2026 Weekday Public Hockey - Holiday",
-      "id": "f91cdb06d88fd6b0"
-    },
     {
       "rink": "LoConte Rink",
       "city": "Medford",
@@ -362,6 +242,18 @@
       "id": "9aff8e3401471864"
     },
     {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "public_skate",
+      "title": "Public Skate",
+      "start": "2027-01-03T14:00:00-05:00",
+      "end": "2027-01-03T15:50:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "0894e0fc1ba70a18"
+    },
+    {
       "rink": "Cronin Rink",
       "city": "Revere",
       "address": "870 Revere Beach Pkwy, Revere, MA",
@@ -384,6 +276,18 @@
       "source_url": "https://warrior.finnlyconnect.com/schedule/20",
       "notes": "Activity: Public Skating 2027 - Weekday Public Skating",
       "id": "db1cc0f53f50761d"
+    },
+    {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "public_skate",
+      "title": "Public Skate",
+      "start": "2027-01-04T11:00:00-05:00",
+      "end": "2027-01-04T13:20:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "26cdf8cd7c6399c2"
     },
     {
       "rink": "Cronin Rink",
@@ -470,6 +374,18 @@
       "id": "b001c43d429066aa"
     },
     {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "stick_puck",
+      "title": "Stick and Puck",
+      "start": "2027-01-06T09:00:00-05:00",
+      "end": "2027-01-06T10:50:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=29877",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "7e8e8dc1e026fddd"
+    },
+    {
       "rink": "LoConte Rink",
       "city": "Medford",
       "address": "97 Locust St, Medford, MA",
@@ -480,6 +396,18 @@
       "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
       "notes": "",
       "id": "220d7309ecb6df4e"
+    },
+    {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "public_skate",
+      "title": "Public Skate",
+      "start": "2027-01-06T11:00:00-05:00",
+      "end": "2027-01-06T13:20:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "20b0e01e143682be"
     },
     {
       "rink": "Warrior Ice Arena",
@@ -552,6 +480,18 @@
       "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
       "notes": "",
       "id": "b19269c9eaa1d098"
+    },
+    {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "stick_puck",
+      "title": "Stick and Puck",
+      "start": "2027-01-08T07:40:00-05:00",
+      "end": "2027-01-08T09:00:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=29877",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "e7af43dacdd71e96"
     },
     {
       "rink": "Warrior Ice Arena",
@@ -650,6 +590,18 @@
       "id": "c3da5340e5723c1d"
     },
     {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "public_skate",
+      "title": "Public Skate",
+      "start": "2027-01-10T14:00:00-05:00",
+      "end": "2027-01-10T15:00:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "bfb55fd65d13a159"
+    },
+    {
       "rink": "Cronin Rink",
       "city": "Revere",
       "address": "870 Revere Beach Pkwy, Revere, MA",
@@ -672,6 +624,18 @@
       "source_url": "https://warrior.finnlyconnect.com/schedule/20",
       "notes": "Activity: Public Skating 2027 - Weekday Public Skating",
       "id": "3c9560a94cdf794a"
+    },
+    {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "public_skate",
+      "title": "Public Skate",
+      "start": "2027-01-11T11:00:00-05:00",
+      "end": "2027-01-11T13:20:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "ac9424e8904b42f9"
     },
     {
       "rink": "Cronin Rink",
@@ -770,6 +734,18 @@
       "id": "583be63aad9a1ed3"
     },
     {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "stick_puck",
+      "title": "Stick and Puck",
+      "start": "2027-01-13T09:00:00-05:00",
+      "end": "2027-01-13T10:50:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=29877",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "3a6504adaf39a5b3"
+    },
+    {
       "rink": "LoConte Rink",
       "city": "Medford",
       "address": "97 Locust St, Medford, MA",
@@ -780,6 +756,18 @@
       "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
       "notes": "",
       "id": "e675244d24176270"
+    },
+    {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "public_skate",
+      "title": "Public Skate",
+      "start": "2027-01-13T11:00:00-05:00",
+      "end": "2027-01-13T13:20:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "a8517da75cd82933"
     },
     {
       "rink": "Cronin Rink",
@@ -864,6 +852,18 @@
       "source_url": "https://warrior.finnlyconnect.com/schedule/20",
       "notes": "Activity: Public Skating 2027 -  Weekday Public Skating",
       "id": "914f888c6413df59"
+    },
+    {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "stick_puck",
+      "title": "Stick and Puck",
+      "start": "2027-01-15T07:40:00-05:00",
+      "end": "2027-01-15T09:00:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=29877",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "1a96fc81ac057625"
     },
     {
       "rink": "Warrior Ice Arena",
@@ -962,6 +962,18 @@
       "id": "9cbe3fc28730b943"
     },
     {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "public_skate",
+      "title": "Public Skate",
+      "start": "2027-01-17T14:00:00-05:00",
+      "end": "2027-01-17T15:00:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "a2bdbbd6e6ac9fcc"
+    },
+    {
       "rink": "Cronin Rink",
       "city": "Revere",
       "address": "870 Revere Beach Pkwy, Revere, MA",
@@ -984,6 +996,18 @@
       "source_url": "https://warrior.finnlyconnect.com/schedule/20",
       "notes": "Activity: Public Skating 2027 - Weekday Public Skating",
       "id": "6eafa6736d7c0e4a"
+    },
+    {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "public_skate",
+      "title": "Public Skate",
+      "start": "2027-01-18T11:00:00-05:00",
+      "end": "2027-01-18T13:20:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "2e6e0aca828d763e"
     },
     {
       "rink": "Cronin Rink",
@@ -1082,6 +1106,18 @@
       "id": "46643a919260af77"
     },
     {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "stick_puck",
+      "title": "Stick and Puck",
+      "start": "2027-01-20T09:00:00-05:00",
+      "end": "2027-01-20T10:50:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=29877",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "3256e3394a7f3b5f"
+    },
+    {
       "rink": "LoConte Rink",
       "city": "Medford",
       "address": "97 Locust St, Medford, MA",
@@ -1092,6 +1128,18 @@
       "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
       "notes": "",
       "id": "f43325bbb0c782a7"
+    },
+    {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "public_skate",
+      "title": "Public Skate",
+      "start": "2027-01-20T11:00:00-05:00",
+      "end": "2027-01-20T13:20:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "1272432f556cd97c"
     },
     {
       "rink": "Warrior Ice Arena",
@@ -1188,6 +1236,18 @@
       "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
       "notes": "",
       "id": "6656a54ee2f9b93f"
+    },
+    {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "stick_puck",
+      "title": "Stick and Puck",
+      "start": "2027-01-22T07:40:00-05:00",
+      "end": "2027-01-22T09:00:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=29877",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "6efd0999ed902447"
     },
     {
       "rink": "Warrior Ice Arena",
@@ -1298,6 +1358,18 @@
       "id": "dcabf9953f535841"
     },
     {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "public_skate",
+      "title": "Public Skate",
+      "start": "2027-01-24T14:00:00-05:00",
+      "end": "2027-01-24T15:00:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "3234f61c7e12720c"
+    },
+    {
       "rink": "Cronin Rink",
       "city": "Revere",
       "address": "870 Revere Beach Pkwy, Revere, MA",
@@ -1320,6 +1392,18 @@
       "source_url": "https://warrior.finnlyconnect.com/schedule/20",
       "notes": "Activity: Public Skating 2027 - Weekday Public Skating",
       "id": "36dc7c74145b5380"
+    },
+    {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "public_skate",
+      "title": "Public Skate",
+      "start": "2027-01-25T11:00:00-05:00",
+      "end": "2027-01-25T13:20:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "dd27b00e3101eeea"
     },
     {
       "rink": "Cronin Rink",
@@ -1418,6 +1502,18 @@
       "id": "f5e6baabcee9fd92"
     },
     {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "stick_puck",
+      "title": "Stick and Puck",
+      "start": "2027-01-27T09:00:00-05:00",
+      "end": "2027-01-27T10:50:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=29877",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "cb82a723e1bcbb5e"
+    },
+    {
       "rink": "LoConte Rink",
       "city": "Medford",
       "address": "97 Locust St, Medford, MA",
@@ -1428,6 +1524,18 @@
       "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
       "notes": "",
       "id": "d228fb5f89f8954c"
+    },
+    {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "public_skate",
+      "title": "Public Skate",
+      "start": "2027-01-27T11:00:00-05:00",
+      "end": "2027-01-27T13:20:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "944599d9784d5091"
     },
     {
       "rink": "Cronin Rink",
@@ -1488,6 +1596,18 @@
       "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
       "notes": "",
       "id": "443f954a8a3f165b"
+    },
+    {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "stick_puck",
+      "title": "Stick and Puck",
+      "start": "2027-01-29T07:40:00-05:00",
+      "end": "2027-01-29T09:00:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=29877",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "19e038c32b482e37"
     },
     {
       "rink": "Warrior Ice Arena",
@@ -1572,6 +1692,18 @@
       "source_url": "https://medfordma.myrec.com/info/calendar/default.aspx?FacilityID=14780",
       "notes": "",
       "id": "7f2c0266cf5b7ee1"
+    },
+    {
+      "rink": "Viglirolo Rink",
+      "city": "Belmont",
+      "address": "10 Concord Ave, Belmont, MA",
+      "kind": "public_skate",
+      "title": "Public Skate",
+      "start": "2027-01-31T14:00:00-05:00",
+      "end": "2027-01-31T15:00:00-05:00",
+      "source_url": "https://belmontma.myrec.com/info/activities/program_details.aspx?ProgramID=30231",
+      "notes": "$7.00 Res, $10.00 Non-Res",
+      "id": "d85ca6b33bc276ef"
     },
     {
       "rink": "Cronin Rink",
@@ -2688,6 +2820,18 @@
       "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
       "notes": "",
       "id": "5d554c3c6f7278d0"
+    },
+    {
+      "rink": "Cronin Rink",
+      "city": "Revere",
+      "address": "870 Revere Beach Pkwy, Revere, MA",
+      "kind": "public_skate",
+      "title": "FMC Ice Sports - Public Skating",
+      "start": "2027-03-31T12:30:00-04:00",
+      "end": "2027-03-31T14:30:00-04:00",
+      "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
+      "notes": "",
+      "id": "9cd782e7b6c7c32e"
     }
   ]
 }
