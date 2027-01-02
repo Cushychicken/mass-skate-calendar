@@ -1,8 +1,8 @@
 {
-  "generated_at": "2027-01-01T10:23:14.203407+00:00",
+  "generated_at": "2027-01-02T10:23:04.459058+00:00",
   "range": {
-    "start": "2027-01-01",
-    "end": "2027-04-01"
+    "start": "2027-01-02",
+    "end": "2027-04-02"
   },
   "sources": [
     {
@@ -32,71 +32,11 @@
     {
       "rink": "Warrior Ice Arena",
       "ok": true,
-      "event_count": 74,
+      "event_count": 70,
       "stale": false
     }
   ],
   "events": [
-    {
-      "rink": "Cronin Rink",
-      "city": "Revere",
-      "address": "870 Revere Beach Pkwy, Revere, MA",
-      "kind": "public_skate",
-      "title": "FMC Ice Sports - Public Skating",
-      "start": "2027-01-01T12:30:00-05:00",
-      "end": "2027-01-01T14:30:00-05:00",
-      "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
-      "notes": "",
-      "id": "f016b275aa635435"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "public_skate",
-      "title": "Public Skating",
-      "start": "2027-01-01T13:00:00-05:00",
-      "end": "2027-01-01T13:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Skating 2027 - Weekday Public Skating - Holiday",
-      "id": "775ff8295ca9f870"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "stick_puck",
-      "title": "Public Hockey",
-      "start": "2027-01-01T14:00:00-05:00",
-      "end": "2027-01-01T14:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Hockey 2027 - Weekday Public Hockey (holiday)",
-      "id": "0d355403ac289415"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "public_skate",
-      "title": "Public Skating",
-      "start": "2027-01-01T15:00:00-05:00",
-      "end": "2027-01-01T15:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Skating 2027 - Weekday Public Skating - Holiday",
-      "id": "6653c6580fdb7fb4"
-    },
-    {
-      "rink": "Warrior Ice Arena",
-      "city": "Boston",
-      "address": "90 Guest St, Boston, MA",
-      "kind": "stick_puck",
-      "title": "Public Hockey",
-      "start": "2027-01-01T16:00:00-05:00",
-      "end": "2027-01-01T16:50:00-05:00",
-      "source_url": "https://warrior.finnlyconnect.com/schedule/20",
-      "notes": "Activity: Public Hockey 2027 - Weekday Public Hockey (holiday)",
-      "id": "2f3553eb140c6a5b"
-    },
     {
       "rink": "Warrior Ice Arena",
       "city": "Boston",
@@ -2760,6 +2700,18 @@
       "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
       "notes": "",
       "id": "1440d535c9e6d0fb"
+    },
+    {
+      "rink": "Cronin Rink",
+      "city": "Revere",
+      "address": "870 Revere Beach Pkwy, Revere, MA",
+      "kind": "public_skate",
+      "title": "FMC Ice Sports - Public Skating",
+      "start": "2027-04-02T12:30:00-04:00",
+      "end": "2027-04-02T14:30:00-04:00",
+      "source_url": "https://fmc.myhalix.io/pages/publicskatingcalendars.revere",
+      "notes": "",
+      "id": "f7329fd7486655d5"
     }
   ]
 }
